@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLOOM — 店舗情報。アクセス・営業時間・定休日などのご案内。" />
+  <title>Information | BLOOM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV（全ページ共通） ===== -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">BLOOM</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#concept">Concept</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#information">Information</a></li>
+        <li><a href="#reservation" class="nav-cta">Reservation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== ← TOPに戻る（固定ページ共通ルール） ===== -->
+  <div class="back-bar">
+    <div class="container">
+      <a href="index.html" class="back-to-top">← TOPに戻る</a>
+    </div>
+  </div>
+
+  <!-- ===== ページヒーロー ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label">Information</p>
+      <h1>Store Information</h1>
+      <p class="page-hero-lead">
+        営業時間・アクセスなど、店舗情報の詳細はこちらからご確認いただけます。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== 店舗情報詳細 ===== -->
+  <section class="info-detail-section">
+    <div class="container">
+
+      <!-- 基本情報 + マップ -->
+      <div class="info-detail-grid fade-in">
+
+        <!-- 基本情報テーブル -->
+        <div>
+          <div class="section-label" style="margin-bottom:8px;">Basic Info</div>
+          <h2 class="section-title" style="font-size:26px; margin-bottom:32px;">基本情報</h2>
+
+          <table class="info-detail-table">
+            <tr>
+              <th>店名</th>
+              <td>BLOOM Café &amp; Dining</td>
+            </tr>
+            <tr>
+              <th>住所</th>
+              <td>
+                〒150-0001<br>
+                東京都渋谷区神宮前 1-2-3<br>
+                ブルームビル 1F
+              </td>
+            </tr>
+            <tr>
+              <th>電話番号</th>
+              <td>
+                <a href="tel:0300000000" style="color: var(--accent);">03-0000-0000</a>
+              </td>
+            </tr>
+            <tr>
+              <th>メール</th>
+              <td>
+                <a href="mailto:hello@bloom-cafe.jp" style="color: var(--accent);">hello@bloom-cafe.jp</a>
+              </td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>
+                平日　11:00 – 21:00（L.O. 20:30）<br>
+                土日祝　10:00 – 22:00（L.O. 21:30）
+              </td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>毎週火曜日（祝日の場合は翌水曜）</td>
+            </tr>
+            <tr>
+              <th>席数</th>
+              <td>32席（個室 1室・4名様まで）</td>
+            </tr>
+            <tr>
+              <th>駐車場</th>
+              <td>なし（近隣にコインパーキングあり）</td>
+            </tr>
+            <tr>
+              <th>SNS</th>
+              <td>
+                <a href="#" style="color:var(--accent);">@bloom_cafe</a>（Instagram）
+              </td>
+            </tr>
+          </table>
+
+          <!-- SNSリンク -->
+          <div class="sns-links">
+            <a href="#" class="sns-link">Instagram</a>
+            <a href="#" class="sns-link">Facebook</a>
+            <a href="#" class="sns-link">LINE公式</a>
+          </div>
+        </div>
+
+        <!-- マップ画像（実際の実装では Google Maps iframe に差し替え） -->
+        <div>
+          <div class="section-label" style="margin-bottom:8px;">Access</div>
+          <h2 class="section-title" style="font-size:26px; margin-bottom:32px;">アクセス</h2>
+
+          <!-- Google Maps を使う場合は以下の img タグを iframe に差し替えてください -->
+          <div class="map-box">
+            <img
+              src="https://images.unsplash.com/photo-1569336415962-a4bd9f69cd83?w=900&q=80"
+              alt="店舗周辺マップ（イメージ）"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- アクセス案内テキスト -->
+          <div style="margin-top: 24px;">
+            <p style="font-size:14px; color:#555; line-height:2;">
+              <strong>電車でお越しの方</strong><br>
+              東京メトロ銀座線・千代田線「表参道駅」A2出口より徒歩5分<br>
+              JR「原宿駅」より徒歩12分
+            </p>
+            <p style="font-size:14px; color:#555; line-height:2; margin-top:16px;">
+              <strong>バスでお越しの方</strong><br>
+              都営バス「神宮前」停留所より徒歩2分
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 営業時間カレンダー補足 -->
+      <div class="fade-in" style="background: var(--light-bg); padding: 48px; margin-top: 48px;">
+        <div class="section-label" style="margin-bottom:8px;">Hours</div>
+        <h2 class="section-title" style="font-size:24px; margin-bottom:28px;">営業時間のご案内</h2>
+        <table class="info-detail-table" style="max-width: 560px;">
+          <tr>
+            <th>月曜</th>
+            <td>11:00 – 21:00</td>
+          </tr>
+          <tr>
+            <th>火曜</th>
+            <td style="color: #c04040;">定休日</td>
+          </tr>
+          <tr>
+            <th>水曜</th>
+            <td>11:00 – 21:00</td>
+          </tr>
+          <tr>
+            <th>木曜</th>
+            <td>11:00 – 21:00</td>
+          </tr>
+          <tr>
+            <th>金曜</th>
+            <td>11:00 – 21:00</td>
+          </tr>
+          <tr>
+            <th>土曜</th>
+            <td>10:00 – 22:00</td>
+          </tr>
+          <tr>
+            <th>日曜・祝日</th>
+            <td>10:00 – 22:00</td>
+          </tr>
+        </table>
+        <p style="font-size:12px; color:#999; margin-top:20px; line-height:1.8;">
+          ※ GW・年末年始などの長期休暇は営業時間が変わる場合がございます。<br>
+          ※ 最新情報は Instagram をご確認ください。
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION（全ページ共通 — index.htmlと同じHTML） ===== -->
+  <section class="reservation" id="reservation">
+    <div class="container">
+      <div class="section-label fade-in">Reservation</div>
+      <h2 class="fade-in">ご予約・お問い合わせ</h2>
+      <p class="rsv-lead fade-in">
+        ご予約はお電話またはフォームにてお受けしております。<br>
+        お気軽にお問い合わせください。
+      </p>
+
+      <form class="rsv-form fade-in" onsubmit="return false;">
+        <div class="rsv-row">
+          <input type="text"  placeholder="お名前 *" required />
+          <input type="email" placeholder="メールアドレス *" required />
+        </div>
+        <div class="rsv-row">
+          <input type="tel"  placeholder="電話番号" />
+          <input type="date" title="ご希望日" />
+        </div>
+        <div class="rsv-row">
+          <select>
+            <option value="">人数を選択</option>
+            <option>1名</option>
+            <option>2名</option>
+            <option>3〜4名</option>
+            <option>5〜8名</option>
+            <option>9名以上</option>
+          </select>
+          <input type="time" title="ご希望時間" />
+        </div>
+        <textarea placeholder="ご要望・アレルギーなどお気軽にご記入ください"></textarea>
+        <button type="submit" class="btn-submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER（全ページ共通） ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">BLOOM</div>
+        <nav class="footer-nav">
+          <a href="concept.html">Concept</a>
+          <a href="menu.html">Menu</a>
+          <a href="information.html">Information</a>
+          <a href="#reservation">Reservation</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 BLOOM. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

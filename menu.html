@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLOOM — メニュー一覧。季節の食材を使ったフード・ドリンク・デザート。" />
+  <title>Menu | BLOOM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV（全ページ共通） ===== -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">BLOOM</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#concept">Concept</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#information">Information</a></li>
+        <li><a href="#reservation" class="nav-cta">Reservation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== ← TOPに戻る（固定ページ共通ルール） ===== -->
+  <div class="back-bar">
+    <div class="container">
+      <a href="index.html" class="back-to-top">← TOPに戻る</a>
+    </div>
+  </div>
+
+  <!-- ===== ページヒーロー ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label">Menu</p>
+      <h1>Our Menu</h1>
+      <p class="page-hero-lead">
+        旬の食材を活かした、季節のメニューをご用意しています。<br>
+        ※ 仕入れ状況により内容が変わる場合がございます。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== メニュー詳細 ===== -->
+  <section class="menu-detail">
+    <div class="container">
+
+      <!-- カテゴリー 1: FOOD -->
+      <div class="menu-detail-section fade-in">
+        <h3 class="menu-category-title">Food</h3>
+        <div class="menu-detail-grid">
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=200&q=80"
+              alt="季節の野菜プレート" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>季節の野菜プレート</h4>
+              <p>朝採れ野菜の盛り合わせ。手づくりドレッシング添え。</p>
+              <p class="menu-detail-price">¥1,280</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=200&q=80"
+              alt="石窯ピザ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>地元チーズの石窯ピザ</h4>
+              <p>地元牧場のモッツァレラと自家製トマトソース。</p>
+              <p class="menu-detail-price">¥1,680</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=200&q=80"
+              alt="バタートースト" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>自家製パンのモーニングセット</h4>
+              <p>毎朝焼きたてのパンとスクランブルエッグ、サラダ付き。</p>
+              <p class="menu-detail-price">¥980</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1547592166-23ac45744acd?w=200&q=80"
+              alt="スープ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>季節のポタージュスープ</h4>
+              <p>野菜の旨みを凝縮した、やさしい味わいのポタージュ。</p>
+              <p class="menu-detail-price">¥580</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=200&q=80"
+              alt="グリーンボウル" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>グリーンボウル（ヴィーガン）</h4>
+              <p>キヌアとアボカド、グリーンの具材を盛り合わせた健康ボウル。</p>
+              <p class="menu-detail-price">¥1,480</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=200&q=80"
+              alt="パスタ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>農家直送トマトのパスタ</h4>
+              <p>甘みの強いトマトを使ったシンプルなマリナーラ。</p>
+              <p class="menu-detail-price">¥1,380</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- カテゴリー 2: DRINK -->
+      <div class="menu-detail-section fade-in">
+        <h3 class="menu-category-title">Drink</h3>
+        <div class="menu-detail-grid">
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=200&q=80"
+              alt="シングルオリジンコーヒー" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>シングルオリジン コーヒー</h4>
+              <p>農園を厳選したスペシャルティコーヒーをハンドドリップで。</p>
+              <p class="menu-detail-price">¥680</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&q=80"
+              alt="抹茶ラテ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>抹茶ラテ</h4>
+              <p>京都産の上質な抹茶を使用。ホット・アイス両方お選びいただけます。</p>
+              <p class="menu-detail-price">¥720</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1534353436294-0dbd4bdac845?w=200&q=80"
+              alt="フレッシュジュース" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>旬のフレッシュジュース</h4>
+              <p>その日の果物を搾りたてで。メニューは日替わりです。</p>
+              <p class="menu-detail-price">¥680</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=200&q=80"
+              alt="ハーブティー" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>ブレンドハーブティー</h4>
+              <p>庭で育てたハーブをブレンド。ほっと落ち着く一杯です。</p>
+              <p class="menu-detail-price">¥620</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- カテゴリー 3: DESSERT -->
+      <div class="menu-detail-section fade-in">
+        <h3 class="menu-category-title">Dessert</h3>
+        <div class="menu-detail-grid">
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=200&q=80"
+              alt="フルーツタルト" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>旬のフルーツタルト</h4>
+              <p>毎朝焼きたてのタルト台に、旬のフルーツをたっぷりと盛り付けました。</p>
+              <p class="menu-detail-price">¥780</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=200&q=80"
+              alt="パンナコッタ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>地元牛乳のパンナコッタ</h4>
+              <p>近くの牧場から届く新鮮な牛乳を使ったやさしい甘さのデザート。</p>
+              <p class="menu-detail-price">¥680</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=200&q=80"
+              alt="チョコレートケーキ" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>ガトーショコラ</h4>
+              <p>ベルギー産チョコレートを贅沢に使用したリッチな一切れ。</p>
+              <p class="menu-detail-price">¥750</p>
+            </div>
+          </div>
+
+          <div class="menu-detail-item">
+            <img class="menu-detail-img"
+              src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=200&q=80"
+              alt="アイスクリーム" loading="lazy" />
+            <div class="menu-detail-info">
+              <h4>手づくりアイスクリーム</h4>
+              <p>バニラ・抹茶・季節のフレーバーからお選びいただけます。</p>
+              <p class="menu-detail-price">¥580</p>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="menu-note fade-in">
+          ※ メニューは仕入れ状況・季節により変更になる場合がございます。<br>
+          ※ アレルギーをお持ちのお客様は、ご注文の際にお知らせください。<br>
+          ※ 表示価格は全て税込みです。
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION（全ページ共通 — index.htmlと同じHTML） ===== -->
+  <section class="reservation" id="reservation">
+    <div class="container">
+      <div class="section-label fade-in">Reservation</div>
+      <h2 class="fade-in">ご予約・お問い合わせ</h2>
+      <p class="rsv-lead fade-in">
+        ご予約はお電話またはフォームにてお受けしております。<br>
+        お気軽にお問い合わせください。
+      </p>
+
+      <form class="rsv-form fade-in" onsubmit="return false;">
+        <div class="rsv-row">
+          <input type="text"  placeholder="お名前 *" required />
+          <input type="email" placeholder="メールアドレス *" required />
+        </div>
+        <div class="rsv-row">
+          <input type="tel"  placeholder="電話番号" />
+          <input type="date" title="ご希望日" />
+        </div>
+        <div class="rsv-row">
+          <select>
+            <option value="">人数を選択</option>
+            <option>1名</option>
+            <option>2名</option>
+            <option>3〜4名</option>
+            <option>5〜8名</option>
+            <option>9名以上</option>
+          </select>
+          <input type="time" title="ご希望時間" />
+        </div>
+        <textarea placeholder="ご要望・アレルギーなどお気軽にご記入ください"></textarea>
+        <button type="submit" class="btn-submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER（全ページ共通） ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">BLOOM</div>
+        <nav class="footer-nav">
+          <a href="concept.html">Concept</a>
+          <a href="menu.html">Menu</a>
+          <a href="information.html">Information</a>
+          <a href="#reservation">Reservation</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 BLOOM. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

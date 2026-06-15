@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLOOM — コンセプト。わたしたちの想いとこだわり。" />
+  <title>Concept | BLOOM</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV（全ページ共通） ===== -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">BLOOM</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#concept">Concept</a></li>
+        <li><a href="index.html#menu">Menu</a></li>
+        <li><a href="index.html#information">Information</a></li>
+        <li><a href="#reservation" class="nav-cta">Reservation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== ← TOPに戻る（固定ページ共通ルール） ===== -->
+  <div class="back-bar">
+    <div class="container">
+      <a href="index.html" class="back-to-top">← TOPに戻る</a>
+    </div>
+  </div>
+
+  <!-- ===== ページヒーロー ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="section-label">Concept</p>
+      <h1>Our Concept</h1>
+      <p class="page-hero-lead">
+        素材と向き合い、丁寧に。<br>
+        BLOOMが大切にしている想いをご紹介します。
+      </p>
+    </div>
+  </section>
+
+  <!-- ===== コンセプト詳細 ===== -->
+  <section class="concept-detail">
+    <div class="container">
+
+      <!-- ストーリーブロック 1 -->
+      <div class="story-block fade-in">
+        <img
+          class="story-img"
+          src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=900&q=80"
+          alt="食材へのこだわり"
+          loading="lazy"
+        />
+        <div class="story-text">
+          <h3>Local &amp; Seasonal</h3>
+          <p>
+            私たちが最もこだわるのは、食材の"近さ"です。
+            地元の農家や漁師から直接仕入れた、その日の朝に収穫された野菜や
+            水揚げされたばかりの鮮魚を使うことで、
+            素材本来の旨みと栄養を最大限に引き出します。
+          </p>
+          <p>
+            旬の食材を取り入れることで、
+            季節ごとに変わるメニューをお楽しみいただけます。
+            自然の恵みとともに、一年を豊かに感じてください。
+          </p>
+        </div>
+      </div>
+
+      <!-- ストーリーブロック 2（逆レイアウト） -->
+      <div class="story-block reverse fade-in">
+        <img
+          class="story-img"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&q=80"
+          alt="丁寧な調理"
+          loading="lazy"
+        />
+        <div class="story-text">
+          <h3>Crafted with Care</h3>
+          <p>
+            急がず、丁寧に。それが私たちのキッチンの哲学です。
+            スープは朝から数時間かけてじっくり煮込み、
+            パンは毎朝焼きたてをご用意します。
+          </p>
+          <p>
+            料理は技術だけでなく、心を込めること。
+            食べた人の顔に笑顔が浮かぶ瞬間を想像しながら、
+            スタッフ全員が一皿一皿に向き合っています。
+          </p>
+        </div>
+      </div>
+
+      <!-- ストーリーブロック 3 -->
+      <div class="story-block fade-in">
+        <img
+          class="story-img"
+          src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&q=80"
+          alt="くつろぎの空間"
+          loading="lazy"
+        />
+        <div class="story-text">
+          <h3>A Space to Breathe</h3>
+          <p>
+            忙しい日常の中で、少し立ち止まれる場所でありたい。
+            インテリアは自然素材を中心に、光や音まで計算した
+            居心地の良い空間づくりを追求しました。
+          </p>
+          <p>
+            ひとりで読書をするも良し、友人とゆっくり話すも良し。
+            どんな時間の過ごし方にも寄り添える場所として、
+            あなたのお越しをお待ちしております。
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== こだわり数値（3つ） ===== -->
+  <section class="concept-values">
+    <div class="container">
+      <div class="section-label fade-in" style="text-align:center;">Our Promise</div>
+      <h2 class="section-title fade-in" style="text-align:center; margin-bottom: 48px;">数字で見るBLOOM</h2>
+
+      <div class="values-grid">
+        <div class="value-item fade-in">
+          <div class="value-num">98<span style="font-size:28px;">%</span></div>
+          <h4>地元食材使用率</h4>
+          <p>仕入れ食材の98%は地元農家・漁師から直接調達しています。</p>
+        </div>
+        <div class="value-item fade-in">
+          <div class="value-num">0</div>
+          <h4>化学調味料不使用</h4>
+          <p>天然の出汁と素材の旨みだけで味付け。添加物フリーを徹底。</p>
+        </div>
+        <div class="value-item fade-in">
+          <div class="value-num">12<span style="font-size:28px;">年</span></div>
+          <h4>地域に根ざした歴史</h4>
+          <p>地域の皆さまに支えられ、12年間変わらずこの場所に立ち続けています。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RESERVATION（全ページ共通 — index.htmlと同じHTML） ===== -->
+  <section class="reservation" id="reservation">
+    <div class="container">
+      <div class="section-label fade-in">Reservation</div>
+      <h2 class="fade-in">ご予約・お問い合わせ</h2>
+      <p class="rsv-lead fade-in">
+        ご予約はお電話またはフォームにてお受けしております。<br>
+        お気軽にお問い合わせください。
+      </p>
+
+      <form class="rsv-form fade-in" onsubmit="return false;">
+        <div class="rsv-row">
+          <input type="text"  placeholder="お名前 *" required />
+          <input type="email" placeholder="メールアドレス *" required />
+        </div>
+        <div class="rsv-row">
+          <input type="tel"  placeholder="電話番号" />
+          <input type="date" title="ご希望日" />
+        </div>
+        <div class="rsv-row">
+          <select>
+            <option value="">人数を選択</option>
+            <option>1名</option>
+            <option>2名</option>
+            <option>3〜4名</option>
+            <option>5〜8名</option>
+            <option>9名以上</option>
+          </select>
+          <input type="time" title="ご希望時間" />
+        </div>
+        <textarea placeholder="ご要望・アレルギーなどお気軽にご記入ください"></textarea>
+        <button type="submit" class="btn-submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER（全ページ共通） ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">BLOOM</div>
+        <nav class="footer-nav">
+          <a href="concept.html">Concept</a>
+          <a href="menu.html">Menu</a>
+          <a href="information.html">Information</a>
+          <a href="#reservation">Reservation</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 BLOOM. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BLOOM — 心地よい時間と、上質なひとときを。" />
+  <title>BLOOM | 公式サイト</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAV（全ページ共通） ===== -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <!-- ブランド名を変更 -->
+      <a href="index.html" class="nav-logo">BLOOM</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#concept">Concept</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#information">Information</a></li>
+        <li><a href="#reservation" class="nav-cta">Reservation</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== 1. HERO ===== -->
+  <section class="hero" id="hero">
+    <!-- 背景画像 URL を差し替えてカスタマイズ -->
+    <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=1600&q=80');"></div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Welcome to Bloom</p>
+      <h1>
+        <span class="sub-title">心地よい時間を、あなたに</span>
+        Bloom
+      </h1>
+      <p class="hero-desc">
+        素材にこだわり、丁寧につくる料理と飲み物。<br>
+        日常の中にある、特別なひととき。
+      </p>
+      <div class="hero-actions">
+        <a href="#reservation" class="btn btn-outline-light">ご予約はこちら</a>
+        <a href="#menu" class="btn btn-outline-light">メニューを見る</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span></span>
+      <p>Scroll</p>
+    </div>
+  </section>
+
+  <!-- ===== 2. CONCEPT（概要） ===== -->
+  <section class="concept" id="concept">
+    <div class="container">
+      <div class="section-label fade-in">Concept</div>
+      <h2 class="section-title fade-in">わたしたちのこだわり</h2>
+
+      <div class="concept-grid">
+        <!-- 概要テキスト -->
+        <div class="concept-text fade-in">
+          <p>
+            BLOOMは、地元の生産者と手を取り合いながら、
+            新鮮な食材を丁寧に調理することにこだわっています。
+            化学調味料や添加物に頼らず、素材本来の旨みと
+            季節の彩りをそのまま食卓へ。
+          </p>
+          <p>
+            ゆっくりと流れる時間の中で、食を通じて
+            心が豊かになる体験をお届けしたい。
+            それが私たちの変わらない想いです。
+          </p>
+          <!-- 詳細ページへのリンク -->
+          <a href="concept.html" class="btn btn-outline">詳しく見る →</a>
+        </div>
+
+        <!-- 概要画像 -->
+        <div class="fade-in">
+          <img
+            class="concept-img"
+            src="https://images.unsplash.com/photo-1493770348161-369560ae357d?w=900&q=80"
+            alt="コンセプトイメージ"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 3. MENU（概要） ===== -->
+  <section id="menu">
+    <div class="container">
+      <div class="section-label fade-in">Menu</div>
+      <h2 class="section-title fade-in">おすすめメニュー</h2>
+
+      <div class="menu-grid">
+        <!-- カード 1 -->
+        <div class="menu-card fade-in">
+          <div class="menu-card-img-wrap">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&q=80"
+              alt="フードメニュー"
+              loading="lazy"
+            />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-label">Food</p>
+            <h3>季節の野菜プレート</h3>
+            <p>その日に届く旬の野菜を使ったヘルシープレート。ドレッシングは手づくりです。</p>
+            <p class="menu-card-price">¥1,280</p>
+          </div>
+        </div>
+
+        <!-- カード 2 -->
+        <div class="menu-card fade-in">
+          <div class="menu-card-img-wrap">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80"
+              alt="ドリンクメニュー"
+              loading="lazy"
+            />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-label">Drink</p>
+            <h3>シングルオリジン コーヒー</h3>
+            <p>農園を厳選した豆を毎日丁寧にハンドドリップ。深みある一杯をどうぞ。</p>
+            <p class="menu-card-price">¥680</p>
+          </div>
+        </div>
+
+        <!-- カード 3 -->
+        <div class="menu-card fade-in">
+          <div class="menu-card-img-wrap">
+            <img
+              class="menu-card-img"
+              src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=600&q=80"
+              alt="デザートメニュー"
+              loading="lazy"
+            />
+          </div>
+          <div class="menu-card-body">
+            <p class="menu-card-label">Dessert</p>
+            <h3>フルーツタルト</h3>
+            <p>毎朝焼きたてのタルトに、旬のフルーツをたっぷりと。甘さひかえめです。</p>
+            <p class="menu-card-price">¥780</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 詳細ページへのリンク -->
+      <div class="menu-more fade-in">
+        <a href="menu.html" class="btn btn-dark">全メニューを見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 4. INFORMATION（概要） ===== -->
+  <section class="information" id="information">
+    <div class="container">
+      <div class="section-label fade-in">Information</div>
+      <h2 class="section-title fade-in">店舗情報</h2>
+
+      <div class="info-grid">
+        <!-- 店舗写真 -->
+        <div class="fade-in">
+          <img
+            class="info-img"
+            src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=900&q=80"
+            alt="店舗外観"
+            loading="lazy"
+          />
+        </div>
+
+        <!-- 基本情報テーブル -->
+        <div class="fade-in">
+          <table class="info-table">
+            <tr>
+              <th>店名</th>
+              <td>BLOOM Café &amp; Dining</td>
+            </tr>
+            <tr>
+              <th>住所</th>
+              <td>〒150-0001<br>東京都渋谷区神宮前 1-2-3<br>ブルームビル 1F</td>
+            </tr>
+            <tr>
+              <th>電話</th>
+              <td>03-0000-0000</td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>
+                平日 11:00 – 21:00<br>
+                土日祝 10:00 – 22:00
+              </td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>毎週火曜日</td>
+            </tr>
+          </table>
+          <a href="information.html" class="btn btn-outline" style="margin-top: 24px; display: inline-block;">詳しく見る →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 5. RESERVATION（共通パーツ） ===== -->
+  <!--
+    ※ このセクションのHTMLはconcept.html / menu.html / information.html にも
+       まったく同じ内容で貼り付けてください（共通ルール）
+  -->
+  <section class="reservation" id="reservation">
+    <div class="container">
+      <div class="section-label fade-in">Reservation</div>
+      <h2 class="fade-in">ご予約・お問い合わせ</h2>
+      <p class="rsv-lead fade-in">
+        ご予約はお電話またはフォームにてお受けしております。<br>
+        お気軽にお問い合わせください。
+      </p>
+
+      <form class="rsv-form fade-in" onsubmit="return false;">
+        <div class="rsv-row">
+          <input type="text"  placeholder="お名前 *" required />
+          <input type="email" placeholder="メールアドレス *" required />
+        </div>
+        <div class="rsv-row">
+          <input type="tel"  placeholder="電話番号" />
+          <input type="date" title="ご希望日" />
+        </div>
+        <div class="rsv-row">
+          <select>
+            <option value="">人数を選択</option>
+            <option>1名</option>
+            <option>2名</option>
+            <option>3〜4名</option>
+            <option>5〜8名</option>
+            <option>9名以上</option>
+          </select>
+          <input type="time" title="ご希望時間" />
+        </div>
+        <textarea placeholder="ご要望・アレルギーなどお気軽にご記入ください"></textarea>
+        <button type="submit" class="btn-submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== 6. FOOTER（全ページ共通） ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-logo">BLOOM</div>
+        <nav class="footer-nav">
+          <a href="concept.html">Concept</a>
+          <a href="menu.html">Menu</a>
+          <a href="information.html">Information</a>
+          <a href="#reservation">Reservation</a>
+        </nav>
+        <p class="footer-copy">&copy; 2026 BLOOM. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
